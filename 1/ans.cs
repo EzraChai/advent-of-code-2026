@@ -19,10 +19,11 @@ public static class Ans
         }
 
         var top3 = counter
+            // .OrderByDescending(x => x.Value)
             .OrderBy(x => x.Value)
             .Take(3);
 
-        var mul = 1;
+        int mul = 1;
         foreach (var (key, count) in top3)
         {
             Console.WriteLine($"{key}: {count}");
