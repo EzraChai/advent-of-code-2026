@@ -13,8 +13,8 @@ public static class AnsB
     private static bool Solve(char[] chars)
     {
         // roygbv
-        char[] seq = { 'r', 'o', 'y', 'g', 'b', 'v' };
-        char[] seq2 = { 'r', 'v', 'b', 'g', 'y', 'o' };
+        char[] seq = ['r', 'o', 'y', 'g', 'b', 'v'];
+        char[] seq2 = ['r', 'v', 'b', 'g', 'y', 'o'];
 
         var newChars = new char[chars.Length];
         var num = 0;
